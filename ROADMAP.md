@@ -9,6 +9,13 @@
 
 ---
 
+### Post-Chimera `CP0` / `CP1` Restructure (2026-12-01)
+- **Avoid the `361-df` Power Wall on *E. coli* `DEV`:** Splitting *E. coli* genes (`40% DEV`) leaves only `~2k–8k` binarized pause peaks, where an omnibus `20×20` (`361 df`) table collapses in power. Make **continuous weighted occupancy across ALL covered codons (`N = 100k–1M`) + 6-class physicochemical alphabet (`25 df`)** the **PRIMARY Stage-1 engine**; reserve `20×20` strictly for `P-site × A-site` or high-$N$ eukaryotic datasets that clear `CP0` `MDE_80%`.
+- **Anti-Saturation Hairpin Gate (Mikl PRF & Disomes):** Require **on-anti-diagonal vs. distance-matched off-anti-diagonal `WC+GU` enrichment** + `GU > AC` strandedness + 1-line distinct-3-mer/dinucleotide baseline on downstream `+4..+36 nt` hairpins.
+- **`CP0` Live Download & Post-Filter `N` Check:** Verify direct download URLs & footprint/wig availability for `GSE86536`, `GSE75897`, `GSE145723`, and Mikl 2020 PRF MPRA before closing `CP0`, and never rescue a null drug/KO `dd` with single-sample vs-background hits.
+
+---
+
 ## Stage 1 — Zero-Rust Fast-Kill Funnel (`CP0` → `CP1`)
 
 ### Checkpoint `CP0` — Design, 3-Way Locked Splits & Real-Genome Null-Oracle Lock
@@ -61,3 +68,4 @@
 
 ## Changelog
 - **2026-12-01:** Initialized repository from `WEFT/adventures/META_PLAN.md` & `docs/BLUEPRINT.md` (`CP0` ready).
+- **2026-12-01 (Post-Chimera Update):** Added 6 universal `META_PLAN.md` §3.7 safeguards (`CP0` `N`/`MDE_80%`, mappability/repeat/3-mer baselines, anti-saturation geometric gate, live download check, first-line vault guard) + track-specific `CP0`/`CP1` restructures.
